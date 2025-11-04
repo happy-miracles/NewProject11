@@ -1,0 +1,104 @@
+{
+  "paper_docs_status": {
+    "D:\\New_project_10-master\\New_project_10-master\\demo\\back-end-python\\chunkit_fronted\\Knowledge_Base\\paper_docs\\论文助手.docx": {
+      "hash": "7ac0b772f54ef476a927cfa65ce1d55d",
+      "processed": true,
+      "last_processed": "2025-10-19T19:11:17.226285",
+      "images_processed": false
+    },
+    "D:\\chunkit_fronted-main\\Knowledge_Base\\paper_docs\\论文助手.docx": {
+      "hash": "7ac0b772f54ef476a927cfa65ce1d55d",
+      "processed": true,
+      "last_processed": "2025-11-03T18:29:49.612672",
+      "images_processed": false
+    }
+  },
+  "fitness_docs_status": {
+    "D:\\New_project_10-master\\New_project_10-master\\demo\\back-end-python\\chunkit_fronted\\Knowledge_Base\\fitness_docs\\健身饮食助手.docx": {
+      "hash": "4235871162c959e5c50d04d490b1249f",
+      "processed": false,
+      "last_processed": "2025-10-21T16:59:35.792000",
+      "images_processed": false
+    },
+    "D:\\chunkit_fronted-main\\Knowledge_Base\\fitness_docs\\健身饮食助手.docx": {
+      "hash": "4235871162c959e5c50d04d490b1249f",
+      "processed": true,
+      "last_processed": "2025-11-03T23:14:26.848884",
+      "images_processed": false
+    },
+    "D:\\chunkit_fronted-main\\Knowledge_Base\\fitness_docs\\饮食建议.docx": {
+      "hash": "132096f8e7a8b60841f0ea79f32f9056",
+      "processed": true,
+      "last_processed": "2025-11-03T23:14:42.505200",
+      "images_processed": true
+    },
+    "D:\\chunkit_fronted-main\\Knowledge_Base\\fitness_docs\\饮食建议2.docx": {
+      "hash": "fadbd92b5e54f0af8e0904a76fb21586",
+      "processed": true,
+      "last_processed": "2025-11-03T23:15:51.577666",
+      "images_processed": false
+    }
+  },
+  "psychology_docs_status": {
+    "D:\\chunkit_fronted-main\\Knowledge_Base\\psychology_docs\\psychology_docs.docx": {
+      "hash": "3c1dcc30dfd7ebd2b07b880ddde6b3ed",
+      "processed": true,
+      "last_processed": "2025-11-03T23:06:50.535164",
+      "images_processed": false
+    },
+    "D:\\chunkit_fronted-main\\Knowledge_Base\\psychology_docs\\01_理论基础与科学原理\\人格心理学理论基础.docx": {
+      "hash": "a1544ffee5aab37a1985f2c70a98b791",
+      "processed": true,
+      "last_processed": "2025-11-03T23:07:22.040038",
+      "images_processed": true
+    },
+    "D:\\chunkit_fronted-main\\Knowledge_Base\\psychology_docs\\01_理论基础与科学原理\\发展心理学全周期.docx": {
+      "hash": "836ba8dedb1b0a7798c923acdeb03947",
+      "processed": true,
+      "last_processed": "2025-11-03T23:08:13.973050",
+      "images_processed": true
+    },
+    "D:\\chunkit_fronted-main\\Knowledge_Base\\psychology_docs\\01_理论基础与科学原理\\心理学基础概念解析.docx": {
+      "hash": "7911551e2351d6da90a4bf0bd501f95e",
+      "processed": true,
+      "last_processed": "2025-11-03T23:08:49.782529",
+      "images_processed": false
+    },
+    "D:\\chunkit_fronted-main\\Knowledge_Base\\psychology_docs\\01_理论基础与科学原理\\心理病理学分类系统.docx": {
+      "hash": "0d3b28dba9f0cb78f68f6e8a3d18b1a9",
+      "processed": true,
+      "last_processed": "2025-11-03T23:09:32.274852",
+      "images_processed": false
+    },
+    "D:\\chunkit_fronted-main\\Knowledge_Base\\psychology_docs\\01_理论基础与科学原理\\情绪科学工作机制.docx": {
+      "hash": "138f3e47d9225a45ee0d4f0e3a9a514e",
+      "processed": true,
+      "last_processed": "2025-11-03T23:10:01.914735",
+      "images_processed": false
+    },
+    "D:\\chunkit_fronted-main\\Knowledge_Base\\psychology_docs\\01_理论基础与科学原理\\社会心理学人际关系.docx": {
+      "hash": "97085e44399009c72426830fbeac4cf6",
+      "processed": true,
+      "last_processed": "2025-11-03T23:10:45.436345",
+      "images_processed": true
+    },
+    "D:\\chunkit_fronted-main\\Knowledge_Base\\psychology_docs\\01_理论基础与科学原理\\神经科学脑机制解析.docx": {
+      "hash": "4239d3dc90d17d70c4f6cc5e495b80ae",
+      "processed": true,
+      "last_processed": "2025-11-03T23:11:29.702001",
+      "images_processed": true
+    },
+    "D:\\chunkit_fronted-main\\Knowledge_Base\\psychology_docs\\01_理论基础与科学原理\\认知心理学原理应用.docx": {
+      "hash": "4dd842e84f20de4285c0fa3678326fb1",
+      "processed": true,
+      "last_processed": "2025-11-03T23:12:07.265077",
+      "images_processed": true
+    },
+    "D:\\chunkit_fronted-main\\Knowledge_Base\\psychology_docs\\02_情绪管理与调节\\情绪与身体连接.docx": {
+      "hash": "4f60a485fe5be6d93ae115e40716a8f9",
+      "processed": true,
+      "last_processed": "2025-11-03T23:12:46.030785",
+      "images_processed": false
+    }
+  }
+}
